@@ -39,12 +39,8 @@ Further classification as SP-SM or SP-SC requires Atterberg limits testing to es
 
 The D-value interpolation formulas reference fixed spreadsheet rows and should be adjusted and verified when analysing a different soil sample.
 
-Project Visuals
+**Project Visuals**
 
-Results Table
+-Results Table
 
-"Results" (results_table.png)
-
-Particle Size Distribution Curve
-
-"Gradation Curve" (gradation_curve.png)
+-Particle Size Distribution Curve
